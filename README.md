@@ -37,7 +37,3 @@ This is a professional, full-featured company website built for **Apex Digi Solu
 | MySQL | Data storage |
 | Ozow API | Payment integration |
 
----
-
-## 📁 Project Structure
-
